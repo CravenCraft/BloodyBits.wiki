@@ -4,19 +4,22 @@ Bloody Bit's has a fairly in depth configuration system. It's broken up into two
 ## Common Config
 This config mainly controls the amount of blood entities allowed at any given time, their despawn time, how close they have to be to any given player to trigger, and what entities do not bleed.
 * `despawn_time` How many ticks (20 ticks = 1 second) until a blood spatter/chunk will fully disappear. **NOTE**: spatters and chunks will slowly fade away or shrink based on this time. So, setting it as longer or shorter will increase or decrease this fade/shrink time respectively.
+* `bleed_when_damaged` Entities will randomly bleedwhen their health drops below 50%. The lower their health drops below 50%, the more often they will bleed. The default is **false**.
 * `max_spatters` How many blood spatters can be in a given world at once. This is determined per world, **NOT** per player. So, having a relatively large number will make sense. The default is **2000**.
+* `blood_spatter_volume` How loud the blood spatters are when hitting a surface. The default is **0.75**.
+* `blood_spray_distance` How far blood will spray from an entity. Higher values means the blood sprays farther away. The default is **0.025**.
 * `show_blood_chunks` Determines whether or not the mod should replace an entity's death poof particles with a spray of blood chunks. This could potentially be heavier on the server since it's introducing more entities. So, I left this as optional. This is on by default.
-* `max_chunks` Similar to the above `max_spatters` in that it determines the max amount of chunks allowed to exist in a given world at once. This can be lower since these only spawn whenever an entity dies, and not when its damaged. The default is **1000**.
-* `distance_to_players` How close in blocks an entity has to be to a player in order for it to spray blood when damaged.
-* `solid_entities` A list that determines what entities do not bleed. This generally includes entities like `skeletons` and the `wither`. Any modded entity can also be added to the list. Just make sure to include the mod prefix (e.x., `alexsmobs:bison`). 
+* `solid_entities` A list that determines what entities do not bleed. This generally includes entities like `skeletons` and the `wither`. Any modded entity can also be added to the list. Just make sure to include the mod prefix (e.x., `alexsmobs:bison`).
+* `blacklist_entities` Some mobs don't play nice with this mod, and may cause crashes. Players can define which mobs they want to blacklist that might be causing some issues by adding to the list. By default there is only one entity that is populated in the list since it is the only entity that I've found causes major issues with my mod: ["alexsmobs:cachalot_whale"].
+* `blacklist_damage_sources` A list of damage sources that are blacklisted from producing blood sprays. A list of vanilla damage sources can be found [here](https://origins.readthedocs.io/en/1.0.3/misc/vanilla_damage_sources/). The default list is ["onFire", "inFire", "starve", "drown", "hotFloor", "dragonBreath", "dryOut", "freeze", "lava"]
 
 ## Client Config
 This config controls whether or not mobs should show damage. 
-* `show_mob_damage` On by default. Will show damage on a mob in the form of bloodying the model of the mob based on the amount of missing health it has. Out of the box this should be supported for all vanilla entities and _most_ modded entities. Certain modded mobs won't be supported (**yet**) as they use different rendering methods than Minecraft does. Some examples of mods that won't show entity damage are `Epic Fight`, `DoomMC`, and `Ice and Fire` (Mainly just the dragons in that mod). But don't worry. You can leave this as true if you're still using those mods. Their entities will simply just retain their normal models.
-* `entity_damage_percent` How much of the entity should be covered in blood based on its current damage. If this is 100%, then when an entity is at 5% health it will have 95% of its model covered in blood.
+* `show_entity_damage` Disabled by default. This setting doesn't do anything as of now. I'm in the process of completely remaking this feature, and it's slow going, but will potentially have some interesting effects in the future. Stay tuned!
+The rest of the client config all depends on the above config option, which as of now should be turned off to keep the mod stable. In the future entity damage will potentially be implemented, but as of now it does nothing.
 
 ## Blood Colors
-There is an additional folder that will be generated whenever the mod is first loaded in. That is the `bloodybits_colors` folder, and within that folder with be a JSON file titled `blood_mobs.json`. This JSON file will contain arrays that have hex color values for particular mobs. Any additional hex color with a list of mobs can be added to this file.
+There is an additional folder that will be generated whenever the mod is first loaded in. That is the `bloodybits_colors` folder, and within that folder with be a JSON file titled `entity_blood_colors.json`. This JSON file will contain arrays that have hex color values for particular mobs. Any additional hex color with a list of mobs can be added to this file.
 
 Example:
 ```
