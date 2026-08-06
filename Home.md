@@ -1,1 +1,3 @@
-Welcome to the BloodyBits wiki!
+Welcome to the BloodyBits wiki! Currently, there are two major versions of this mod. The old V1 (up to 1.3.4) and the new V2. V1 uses blood entities, which while they were easier to work with, came at a higher performance cost as well as the cost of them not playing so nice with other mods.
+
+V2 now uses particles! This system should be a LOT more performant as well as less error prone with other mods. V2 also introduces a completely data driven blood color system, which will allow mod/modpack authors to easily add custom blood colors (or blacklist entities that should not bleed) to their custom mobs.
