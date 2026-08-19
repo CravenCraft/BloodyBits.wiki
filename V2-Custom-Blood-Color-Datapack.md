@@ -35,3 +35,5 @@ Above is an example of a mod's entity that a tag should apply to.
 ### NOTE:
 
 With future updates I will add more mod compats to the base datapack of Bloody Bits. If you have a specific mod that you would like added, just let me know, and I'll see if I can get it added in! If I can't, then it's fully possible to add them in yourself via a custom datapack.
+
+[Download Link](https://github.com/CravenCraft/BloodyBits/blob/feature/particle-update/DefaultBloodyBitsDatapack/DefaultBloodyBitsDatapack.zip)
