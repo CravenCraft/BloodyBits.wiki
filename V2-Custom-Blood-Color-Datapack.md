@@ -36,8 +36,7 @@ Above is an example of a mod's entity that a tag should apply to.
 
 With future updates I will add more mod compats to the base datapack of Bloody Bits. If you have a specific mod that you would like added, just let me know, and I'll see if I can get it added in! If I can't, then it's fully possible to add them in yourself via a custom datapack.
 
-### Default Datapack Download
+### Default Datapack Downloads
 
-[DefaultBloodyBitsDatapack_1.21.1.zip](https://github.com/CravenCraft/BloodyBits/raw/refs/heads/version/1.21.1/BloodyBitsDefaultDatapack_1.21.1.zip)
-
-[DefaultBloodyBitsDatapack_1.20.1.zip](https://github.com/CravenCraft/BloodyBits/raw/refs/heads/version/1.20.1/DefaultBloodyBitsDatapack_1.20.1.zip)
+* [DefaultBloodyBitsDatapack_1.21.1.zip](https://github.com/CravenCraft/BloodyBits/raw/refs/heads/version/1.21.1/BloodyBitsDefaultDatapack_1.21.1.zip)
+* [DefaultBloodyBitsDatapack_1.20.1.zip](https://github.com/CravenCraft/BloodyBits/raw/refs/heads/version/1.20.1/DefaultBloodyBitsDatapack_1.20.1.zip)
