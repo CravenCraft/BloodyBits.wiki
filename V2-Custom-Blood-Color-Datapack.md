@@ -38,4 +38,5 @@ With future updates I will add more mod compats to the base datapack of Bloody B
 
 ### Default Datapack Download
 
-[DefaultBloodyBitsDatapack_1.21.1.zip](https://github.com/CravenCraft/BloodyBits/raw/refs/heads/main/BloodyBitsDefaultDatapack_1.21.1.zip)
+[DefaultBloodyBitsDatapack_1.21.1.zip](https://github.com/CravenCraft/BloodyBits/raw/refs/heads/version/1.21.1/BloodyBitsDefaultDatapack_1.21.1.zip)
+[DefaultBloodyBitsDatapack_1.20.1.zip](https://github.com/CravenCraft/BloodyBits/raw/refs/heads/version/1.20.1/DefaultBloodyBitsDatapack_1.20.1.zip)
